@@ -14,10 +14,7 @@ def test_valid_login(page):
 
     # Wait for dashboard navigation
     page.wait_for_url("**/dashboard/index")
-
     # Assert dashboard URL
     assert "dashboard" in page.url.lower()
-
-    time.sleep(20)
 
 
