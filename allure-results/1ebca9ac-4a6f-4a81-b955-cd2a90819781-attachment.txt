@@ -1,0 +1,37 @@
+[32mINFO    [0m PlaywrightFramework:basePage.py:32 Waiting for element: input[name='username']
+[32mINFO    [0m PlaywrightFramework:basePage.py:36 Element is visible: input[name='username']
+[32mINFO    [0m PlaywrightFramework:loginPage.py:19 Username field is visible
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: input[name='username']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: input[name='username']
+[32mINFO    [0m PlaywrightFramework:loginPage.py:22 Username entered successfully
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: input[name='password']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: input[name='password']
+[32mINFO    [0m PlaywrightFramework:loginPage.py:25 Password entered successfully
+[32mINFO    [0m PlaywrightFramework:basePage.py:10 Clicking element: button[type='submit']
+[32mINFO    [0m PlaywrightFramework:basePage.py:14 Successfully clicked: button[type='submit']
+[32mINFO    [0m PlaywrightFramework:loginPage.py:28 Login button clicked
+[32mINFO    [0m PlaywrightFramework:loginPage.py:30 Login process completed
+[32mINFO    [0m PlaywrightFramework:test_pim.py:13 ========== PIM Test Started ==========
+[32mINFO    [0m PlaywrightFramework:test_pim.py:18 Navigating to PIM
+[32mINFO    [0m PlaywrightFramework:basePage.py:32 Waiting for element: //span[normalize-space()='PIM']
+[32mINFO    [0m PlaywrightFramework:basePage.py:36 Element is visible: //span[normalize-space()='PIM']
+[32mINFO    [0m PlaywrightFramework:basePage.py:10 Clicking element: //span[normalize-space()='PIM']
+[32mINFO    [0m PlaywrightFramework:basePage.py:14 Successfully clicked: //span[normalize-space()='PIM']
+[32mINFO    [0m PlaywrightFramework:test_pim.py:22 Successfully navigated to PIM
+[32mINFO    [0m PlaywrightFramework:test_pim.py:25 Clicking Add Employee
+[32mINFO    [0m PlaywrightFramework:basePage.py:10 Clicking element: //a[normalize-space()='Add Employee']
+[32mINFO    [0m PlaywrightFramework:basePage.py:14 Successfully clicked: //a[normalize-space()='Add Employee']
+[32mINFO    [0m PlaywrightFramework:test_pim.py:29 Add Employee form opened
+[32mINFO    [0m PlaywrightFramework:test_pim.py:32 Entering employee details
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: input[name='firstName']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: input[name='firstName']
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: input[name='middleName']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: input[name='middleName']
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: input[name='lastName']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: input[name='lastName']
+[32mINFO    [0m PlaywrightFramework:basePage.py:10 Clicking element: button[type='submit']
+[32mINFO    [0m PlaywrightFramework:basePage.py:14 Successfully clicked: button[type='submit']
+[32mINFO    [0m PlaywrightFramework:test_pim.py:40 Employee details submitted successfully
+[32mINFO    [0m PlaywrightFramework:test_pim.py:43 Verifying Personal Details page
+[32mINFO    [0m PlaywrightFramework:test_pim.py:47 Personal Details page verified successfully
+[32mINFO    [0m PlaywrightFramework:test_pim.py:49 ========== PIM Test Passed ==========

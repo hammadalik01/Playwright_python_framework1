@@ -1,0 +1,36 @@
+[32mINFO    [0m PlaywrightFramework:basePage.py:32 Waiting for element: input[name='username']
+[32mINFO    [0m PlaywrightFramework:basePage.py:36 Element is visible: input[name='username']
+[32mINFO    [0m PlaywrightFramework:loginPage.py:19 Username field is visible
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: input[name='username']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: input[name='username']
+[32mINFO    [0m PlaywrightFramework:loginPage.py:22 Username entered successfully
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: input[name='password']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: input[name='password']
+[32mINFO    [0m PlaywrightFramework:loginPage.py:25 Password entered successfully
+[32mINFO    [0m PlaywrightFramework:basePage.py:10 Clicking element: button[type='submit']
+[32mINFO    [0m PlaywrightFramework:basePage.py:14 Successfully clicked: button[type='submit']
+[32mINFO    [0m PlaywrightFramework:loginPage.py:28 Login button clicked
+[32mINFO    [0m PlaywrightFramework:loginPage.py:30 Login process completed
+[32mINFO    [0m PlaywrightFramework:test_admin.py:22 ========== Admin Test Started ==========
+[32mINFO    [0m PlaywrightFramework:test_admin.py:23 Job Title being created: Mobile QA
+[32mINFO    [0m PlaywrightFramework:test_admin.py:28 Navigating to Admin
+[32mINFO    [0m PlaywrightFramework:basePage.py:10 Clicking element: //span[normalize-space()='Admin']
+[32mINFO    [0m PlaywrightFramework:basePage.py:14 Successfully clicked: //span[normalize-space()='Admin']
+[32mINFO    [0m PlaywrightFramework:test_admin.py:32 Successfully navigated to Admin
+[32mINFO    [0m PlaywrightFramework:test_admin.py:35 Navigating to Job Titles
+[32mINFO    [0m PlaywrightFramework:test_admin.py:40 Job Titles page verified successfully
+[32mINFO    [0m PlaywrightFramework:test_admin.py:43 Adding new Job Title: Mobile QA
+[32mINFO    [0m PlaywrightFramework:basePage.py:10 Clicking element: //button[normalize-space()='Add']
+[32mINFO    [0m PlaywrightFramework:basePage.py:14 Successfully clicked: //button[normalize-space()='Add']
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: (//input)[2]
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: (//input)[2]
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: textarea[placeholder='Type description here']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: textarea[placeholder='Type description here']
+[32mINFO    [0m PlaywrightFramework:basePage.py:18 Entering text into: textarea[placeholder='Add note']
+[32mINFO    [0m PlaywrightFramework:basePage.py:22 Successfully entered text into: textarea[placeholder='Add note']
+[32mINFO    [0m PlaywrightFramework:basePage.py:10 Clicking element: button[type='submit']
+[32mINFO    [0m PlaywrightFramework:basePage.py:14 Successfully clicked: button[type='submit']
+[32mINFO    [0m PlaywrightFramework:test_admin.py:53 Job Title submitted: Mobile QA
+[32mINFO    [0m PlaywrightFramework:test_admin.py:56 Verifying Job Title: Mobile QA
+[32mINFO    [0m PlaywrightFramework:test_admin.py:60 Job Title created successfully: Mobile QA
+[32mINFO    [0m PlaywrightFramework:test_admin.py:62 ========== Admin Test Passed ==========

@@ -1,0 +1,59 @@
+2026-12-20 15:02:33,847 - INFO - Waiting for element: input[name='username']
+2026-12-20 15:02:34,806 - INFO - Element is visible: input[name='username']
+2026-12-20 15:02:34,807 - INFO - Username field is visible
+2026-12-20 15:02:34,807 - INFO - Entering text into: input[name='username']
+2026-12-20 15:02:35,404 - INFO - Successfully entered text into: input[name='username']
+2026-12-20 15:02:35,404 - INFO - Username entered successfully
+2026-12-20 15:02:35,404 - INFO - Entering text into: input[name='password']
+2026-12-20 15:02:35,993 - INFO - Successfully entered text into: input[name='password']
+2026-12-20 15:02:35,993 - INFO - Password entered successfully
+2026-12-20 15:02:35,993 - INFO - Clicking element: button[type='submit']
+2026-12-20 15:02:37,648 - INFO - Successfully clicked: button[type='submit']
+2026-12-20 15:02:37,648 - INFO - Login button clicked
+2026-12-20 15:02:37,648 - INFO - Login process completed
+2026-12-20 15:02:42,130 - INFO - ========== Admin Test Started ==========
+2026-12-20 15:02:42,131 - INFO - Job Title being created: Mobile QA
+2026-12-20 15:02:42,131 - INFO - Navigating to Admin
+2026-12-20 15:02:42,131 - INFO - Clicking element: //span[normalize-space()='Admin']
+2026-12-20 15:02:45,103 - INFO - Successfully clicked: //span[normalize-space()='Admin']
+2026-12-20 15:02:45,103 - INFO - Successfully navigated to Admin
+2026-12-20 15:02:45,104 - INFO - Navigating to Job Titles
+2026-12-20 15:02:47,000 - INFO - Job Titles page verified successfully
+2026-12-20 15:02:47,001 - INFO - Adding new Job Title: Mobile QA
+2026-12-20 15:02:47,001 - INFO - Clicking element: //button[normalize-space()='Add']
+2026-12-20 15:02:48,255 - INFO - Successfully clicked: //button[normalize-space()='Add']
+2026-12-20 15:02:48,255 - INFO - Entering text into: (//input)[2]
+2026-12-20 15:02:48,802 - INFO - Successfully entered text into: (//input)[2]
+2026-12-20 15:02:48,802 - INFO - Entering text into: textarea[placeholder='Type description here']
+2026-12-20 15:02:49,353 - INFO - Successfully entered text into: textarea[placeholder='Type description here']
+2026-12-20 15:02:49,354 - INFO - Entering text into: textarea[placeholder='Add note']
+2026-12-20 15:02:49,885 - INFO - Successfully entered text into: textarea[placeholder='Add note']
+2026-12-20 15:02:49,885 - INFO - Clicking element: button[type='submit']
+2026-12-20 15:02:50,436 - INFO - Successfully clicked: button[type='submit']
+2026-12-20 15:02:50,437 - INFO - Job Title submitted: Mobile QA
+2026-12-20 15:02:50,437 - INFO - Verifying Job Title: Mobile QA
+2026-12-20 15:02:53,903 - INFO - Job Title created successfully: Mobile QA
+2026-12-20 15:02:53,903 - INFO - ========== Admin Test Passed ==========
+2026-12-20 15:02:57,116 - INFO - ========== Admin Test Started ==========
+2026-12-20 15:02:57,116 - INFO - Job Title being created: Backend Testing
+2026-12-20 15:02:57,117 - INFO - Navigating to Admin
+2026-12-20 15:02:57,117 - INFO - Clicking element: //span[normalize-space()='Admin']
+2026-12-20 15:02:58,693 - INFO - Successfully clicked: //span[normalize-space()='Admin']
+2026-12-20 15:02:58,693 - INFO - Successfully navigated to Admin
+2026-12-20 15:02:58,694 - INFO - Navigating to Job Titles
+2026-12-20 15:03:00,386 - INFO - Job Titles page verified successfully
+2026-12-20 15:03:00,386 - INFO - Adding new Job Title: Backend Testing
+2026-12-20 15:03:00,387 - INFO - Clicking element: //button[normalize-space()='Add']
+2026-12-20 15:03:01,752 - INFO - Successfully clicked: //button[normalize-space()='Add']
+2026-12-20 15:03:01,752 - INFO - Entering text into: (//input)[2]
+2026-12-20 15:03:02,316 - INFO - Successfully entered text into: (//input)[2]
+2026-12-20 15:03:02,316 - INFO - Entering text into: textarea[placeholder='Type description here']
+2026-12-20 15:03:02,849 - INFO - Successfully entered text into: textarea[placeholder='Type description here']
+2026-12-20 15:03:02,849 - INFO - Entering text into: textarea[placeholder='Add note']
+2026-12-20 15:03:03,381 - INFO - Successfully entered text into: textarea[placeholder='Add note']
+2026-12-20 15:03:03,381 - INFO - Clicking element: button[type='submit']
+2026-12-20 15:03:03,924 - INFO - Successfully clicked: button[type='submit']
+2026-12-20 15:03:03,925 - INFO - Job Title submitted: Backend Testing
+2026-12-20 15:03:03,926 - INFO - Verifying Job Title: Backend Testing
+2026-12-20 15:03:08,674 - INFO - Job Title created successfully: Backend Testing
+2026-12-20 15:03:08,675 - INFO - ========== Admin Test Passed ==========

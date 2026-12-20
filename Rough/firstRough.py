@@ -1,4 +1,5 @@
 
+import re
 from playwright.sync_api import Playwright, sync_playwright, expect
 
 
@@ -9,32 +10,39 @@ def run(playwright: Playwright) -> None:
     page = context.new_page()
 
     # Open OrangeHRM
-    page.goto(
-        "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
-    )
+    page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
 
     # Login
     page.get_by_role("textbox", name="Username").fill("Admin")
     page.get_by_role("textbox", name="Password").fill("admin123")
     page.get_by_role("button", name="Login").click()
 
-    # Verify dashboard
-    expect(page.get_by_role("heading", name="Dashboard")).to_be_visible()
+    # Navigate to Admin
+    page.get_by_role("link", name="Admin").click()
 
-    # Navigate to PIM
-    page.get_by_role("link", name="PIM").click()
-    page.get_by_role("link", name="Add Employee").click()
+    # Navigate to Job Titles
+    page.get_by_role("listitem").filter(has_text="Job").click()
+    page.get_by_role("menuitem", name="Job Titles").click()
 
-    # Add Employee Details
-    page.get_by_role("textbox", name="First Name").fill("hammad")
-    page.get_by_role("textbox", name="Middle Name").fill("Ali")
-    page.get_by_role("textbox", name="Last Name").fill("khan")
+    # Click Add
+    page.get_by_role("button", name=" Add").click()
 
-    # Save Employee
+    # Enter Job Title
+    page.get_by_role("textbox").nth(1).fill("SQA")
+
+    # Enter Description
+    page.get_by_role("textbox", name="Type description here").fill("Web testing")
+
+    # Enter Note
+    page.get_by_role("textbox", name="Add note").fill("Here is free")
+
+    # Save
     page.get_by_role("button", name="Save").click()
 
-    # Verify employee was added
-    expect(page.get_by_role("heading", name="Personal Details")).to_be_visible()
+    # Assertion: Verify Job Title is created
+    expect(page.get_by_text("SQA", exact=True)).to_be_visible()
+
+    print("Job Title SQA added successfully!")
 
     # Close browser
     context.close()

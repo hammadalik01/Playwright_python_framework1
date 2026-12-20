@@ -43,3 +43,5 @@ class PimPage(BasePage):
             self.page.locator(self.personal_details_header)
         ).to_be_visible()
 
+
+
