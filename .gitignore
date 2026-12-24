@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Test reports
+allure-results/
+allure-report/
+
+# Logs
+logs/
+
+# Authentication
+.auth/
+
+# Environment variables
+config/qa.env
+
+# IDE
+.idea/
