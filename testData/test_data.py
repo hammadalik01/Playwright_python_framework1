@@ -19,5 +19,14 @@ class TestData:
     EDUCATION_NAME = "Human Computer Interaction"
     EDIT_EDUCATION_NAME = "Digital Learning Game"
 
+    # License Test Data
+    LICENSE_NAME = "13456987 one"
+    EDIT_LICENSE_NAME = "13456987 one Edit one"
 
+    # Languages Test Data
+    LANGUAGE_NAME = "Urdu"
+    DUPLICATE_LANGUAGE_NAME = "Arabic"
+
+    # Membership Test Data
+    MEMBERSHIP_NAME = "HCI"
 

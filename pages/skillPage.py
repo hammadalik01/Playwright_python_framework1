@@ -1,6 +1,4 @@
 
-from playwright.sync_api import expect
-
 from pages.basePage import BasePage
 
 
@@ -48,9 +46,8 @@ class SkillPage(BasePage):
 
     # Assertions
     def verify_skills_page(self):
-        expect(
-            self.page.locator(self.skills_header)
-        ).to_be_visible()
+        self.verify_element_visible(self.skills_header)
 
-    def get_success_message(self):
-        return self.page.locator(self.success_toast)
+    def verify_success_message(self, message):
+        self.verify_element_visible(self.success_toast)
+        self.verify_element_contains_text(self.success_toast, message)
