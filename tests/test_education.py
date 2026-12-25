@@ -1,9 +1,11 @@
+
 import pytest
 import allure
-from playwright.sync_api import expect
+
 from pages.educationPage import EducationPage
 from testData.test_data import TestData
 from utilities.logger import logger
+
 
 @allure.title("Verify Successful Education Creation")
 @allure.description(
@@ -24,10 +26,7 @@ def test_add_education_successfully(logged_in_page):
         education.click_add_button()
         education.add_education(TestData.EDUCATION_NAME)
 
-        expect(education.get_success_message()).to_be_visible()
-        expect(education.get_success_message()).to_contain_text(
-            TestData.SUCCESS_MESSAGE
-        )
+        education.verify_success_message(TestData.SUCCESS_MESSAGE)
 
     logger.info("Education created successfully")
 
@@ -50,10 +49,7 @@ def test_edit_education_successfully(logged_in_page):
     with allure.step("Edit existing Education"):
         education.edit_education(TestData.EDIT_EDUCATION_NAME)
 
-        expect(education.get_success_message()).to_be_visible()
-        expect(education.get_success_message()).to_contain_text(
-            TestData.SUCCESS_UPDATE_MESSAGE
-        )
+        education.verify_success_message(TestData.SUCCESS_UPDATE_MESSAGE)
 
     logger.info("Education updated successfully")
 
@@ -76,17 +72,11 @@ def test_delete_education_successfully(logged_in_page):
     with allure.step("Delete original education"):
         education.delete_education(TestData.EDUCATION_NAME)
 
-        expect(education.get_success_message()).to_be_visible()
-        expect(education.get_success_message()).to_contain_text(
-            TestData.SUCCESS_DELETE_MESSAGE
-        )
+        education.verify_success_message(TestData.SUCCESS_DELETE_MESSAGE)
 
     with allure.step("Delete updated education"):
         education.delete_education(TestData.EDIT_EDUCATION_NAME)
 
-        expect(education.get_success_message()).to_be_visible()
-        expect(education.get_success_message()).to_contain_text(
-            TestData.SUCCESS_DELETE_MESSAGE
-        )
+        education.verify_success_message(TestData.SUCCESS_DELETE_MESSAGE)
 
     logger.info("Education records deleted successfully")

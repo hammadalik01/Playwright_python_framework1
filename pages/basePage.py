@@ -1,9 +1,12 @@
+from playwright.sync_api import expect
 from utilities.logger import logger
 
 class BasePage:
 
     def __init__(self, page):
         self.page = page
+
+    # ==================== Common Actions ====================
 
     def click_element(self, locator):
 
@@ -34,3 +37,17 @@ class BasePage:
         self.page.locator(locator).wait_for(state="visible")
 
         logger.info(f"Element is visible: {locator}")
+
+    # ==================== Common Assertions ====================
+
+    def verify_element_visible(self, locator):
+
+        expect(
+            self.page.locator(locator)
+        ).to_be_visible()
+
+    def verify_element_contains_text(self, locator, text):
+
+        expect(
+            self.page.locator(locator)
+        ).to_contain_text(text)

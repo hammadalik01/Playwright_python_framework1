@@ -1,8 +1,5 @@
-
 import pytest
 import allure
-from playwright.sync_api import expect
-
 from pages.skillPage import SkillPage
 from testData.test_data import TestData
 from utilities.logger import logger
@@ -31,7 +28,4 @@ def test_add_skill_successfully(logged_in_page):
             TestData.SKILL_DESCRIPTION
         )
 
-        expect(skill.get_success_message()).to_be_visible()
-        expect(skill.get_success_message()).to_contain_text(TestData.SUCCESS_MESSAGE)
-
-    logger.info("Skill created successfully")
+    skill.verify_success_message(TestData.SUCCESS_MESSAGE)

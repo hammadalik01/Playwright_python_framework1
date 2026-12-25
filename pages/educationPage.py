@@ -1,4 +1,3 @@
-from playwright.sync_api import expect
 
 from pages.basePage import BasePage
 
@@ -16,16 +15,14 @@ class EducationPage(BasePage):
     save_button = "//button[@type='submit']"
     success_toast = ".oxd-toast--success"
 
-    #Edit Education Locators
-    edit_input ="//input[@class='oxd-input oxd-input--focus']"
+    # Edit Education Locators
+    edit_input = "//input[@class='oxd-input oxd-input--focus']"
     edit_education_name_input = "form"
     edit_button = "//div[@role='table']//div[1]//div[1]//div[3]//div[1]//button[2]//i[1]"
 
     # Locators for Delete
     delete_button = "div:nth-child(4) > .oxd-table-row > div:nth-child(3) > .oxd-table-cell-actions > button"
     confirm_delete_button = "//button[normalize-space()='Yes, Delete']"
-
-
 
     # Actions
     def navigate_to_admin(self):
@@ -54,15 +51,13 @@ class EducationPage(BasePage):
 
     # Assertions
     def verify_education_page(self):
-        expect(
-            self.page.locator(self.education_header)
-        ).to_be_visible()
+        self.verify_element_visible(self.education_header)
 
-    # Getters
-    def get_success_message(self):
-        return self.page.locator(self.success_toast)
+    def verify_success_message(self, message):
+        self.verify_element_visible(self.success_toast)
+        self.verify_element_contains_text(self.success_toast, message)
 
-    #Actions For education Update
+    # Actions For Education Update
     def click_edit_button(self):
         self.click_element(self.edit_button)
 
@@ -74,9 +69,7 @@ class EducationPage(BasePage):
         self.edit_education_name(education_name)
         self.click_save_button()
 
-
     # Actions For Delete
-
     def click_delete_button(self, education_name):
         row = self.page.get_by_role("row").filter(
             has_text=education_name
@@ -89,6 +82,3 @@ class EducationPage(BasePage):
     def delete_education(self, education_name):
         self.click_delete_button(education_name)
         self.confirm_delete_education()
-
-
-
